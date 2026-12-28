@@ -99,29 +99,20 @@ For project work, keep a folder like:
 
 ## Failure Handling
 
-If direct publisher navigation triggers ScienceDirect "Are you a robot?", Cloudflare, CAPTCHA, or another bot challenge:
-
-- First, attempt automatic verification via `scripts/lib/anti-bot.mjs`.
-- If auto-verification succeeds, continue the download normally.
-- If auto-verification fails, record `verification_auto_failed` or `sciencedirect_robot_check`.
-- Ask the user to solve it in Chrome.
-- Then continue once from the same now-open page.
-- If the same challenge immediately reappears, mark `do_not_auto_retry` and move on.
-
 If shell `Invoke-WebRequest` or `curl` returns 403 but the PDF opens in Chrome:
 
 - Use `browser_pdf_downloader.mjs`; this is the normal institutional-access case.
 
 If a page shows publisher bot verification, CAPTCHA, Cloudflare, QR login, SMS/OTP, or another security challenge:
 
-- Do not ask for or accept institutional credentials in chat. Publisher API keys follow the separate save-on-receipt rule in `../SKILL.md`.
+- Do not ask for or accept institutional credentials in chat. Use the local credential configuration for publisher APIs.
 - Pause and ask the user to complete the verification in Chrome.
 - Record `publisher_verification_waiting_user` in `publisher_verification.tsv`, or `sciencedirect_robot_check` for ScienceDirect.
-- Continue only after the user says the browser step is complete.
+- Continue only after the user says the browser step is complete. If the same challenge returns, mark `do_not_auto_retry` and move on.
 
 If a page shows institutional SSO, CAS, CARSI/Shibboleth, OpenAthens, SAML, federation/WAYF/机构选择, database login, or IP-login options:
 
-- Do not ask for or accept institutional credentials in chat. Publisher API keys follow the separate save-on-receipt rule in `../SKILL.md`.
+- Do not ask for or accept institutional credentials in chat. Use the local credential configuration for publisher APIs.
 - If the user has explicitly authorized it and the browser has already filled credentials, click the visible login/confirm button once.
 - Otherwise pause and ask the user to complete the login in the browser.
 - Record `carsi_waiting_user` or `carsi_resolved_retry_needed` in `carsi_retry.tsv` as appropriate.

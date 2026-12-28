@@ -30,7 +30,7 @@ If the user explicitly asks to generate a manuscript schematic, graphical abstra
 
 For this route:
 
-1. Read [manifest.yaml](manifest.yaml) and the `always_load` files.
+1. Use [manifest.yaml](manifest.yaml) for the relevant workflow and backend.
 2. Read [references/ai-graphical-abstract-workflow.md](references/ai-graphical-abstract-workflow.md).
 3. Read [references/openrouter-image-generation.md](references/openrouter-image-generation.md).
 4. Use [scripts/generate_openrouter_schematic.py](scripts/generate_openrouter_schematic.py) when the user wants a real API call or a reproducible payload.
@@ -44,7 +44,7 @@ Only continue to the Python/R backend gate for plotting, charting, data visualiz
 
 Read [manifest.yaml](manifest.yaml). It declares the `backend` axis, the allowed values, and the file paths each value maps to.
 
-Also read every file listed under `always_load` (`static/core/contract.md` and `static/core/stance.md`). These hold the figure contract, the backend gate, the missing-runtime rule, the privacy rule, and the default operating stance that apply to every figure job.
+For this specialized workflow read [the contract](static/core/contract.md) and [default stance](static/core/stance.md). These hold the figure contract, the backend gate, the missing-runtime rule, the privacy rule, and the default operating stance that apply to every figure job.
 
 ### 2. Resolve the plotting backend
 

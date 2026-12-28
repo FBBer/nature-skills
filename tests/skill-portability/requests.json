@@ -1,0 +1,146 @@
+[
+  {
+    "id": "01",
+    "directory": "nature-academic-search",
+    "skill": "nature-academic-search",
+    "prompt": "离线将下面的两条模拟文献转成 RIS。只给导入内容。\n@article{A1,author={Chen, Lan and Park, Min},title={Checks for a rectangular mesh},journal={Grid Letters},year={2024},volume={7},number={2},pages={11--18}}\n@article{A2,author={Vega, Rosa},title={A small grid study},journal={Grid Letters},year={2025},volume={8},pages={21--27},doi={10.9999/example.2024.111}}"
+  },
+  {
+    "id": "02",
+    "directory": "nature-citation",
+    "skill": "nature-citation",
+    "prompt": "材料只有一句 “We observed lower median runtime for model A on one GPU.” 它能支持“模型 A 在各类硬件上都更快且能耗更低”吗？请给个可用的替换句。"
+  },
+  {
+    "id": "03",
+    "directory": "nature-data",
+    "skill": "nature-data",
+    "prompt": "Please fix this one availability sentence, “All data are publicly available.” Only the summary table is in Supplementary Table 2. Individual records require approval by the data committee."
+  },
+  {
+    "id": "04",
+    "directory": "nature-downloader",
+    "skill": "nature-downloader",
+    "prompt": "我只需要正文 PDF。已有 paper.pdf，返回 HTTP 200，文件前几行是 <html><title>Sign in</title>。这条任务能记成功吗？只判断现有记录。"
+  },
+  {
+    "id": "05",
+    "directory": "nature-experiment-log",
+    "skill": "nature-experiment-log",
+    "prompt": "只补记实验 X7 样品 A 的一行。操作者手记为 0.72 mm，仪表照片转录是 0.27 mm，时间都为 09:14。先在这里给草稿。"
+  },
+  {
+    "id": "06",
+    "directory": "nature-figure",
+    "skill": "nature-figure",
+    "prompt": "同一批样品 a、b、c、d，处理前分别是 20、28、30、36 ms，处理后是 14、29、21、31 ms。读者最关心哪个样品变慢了。只给出你的构图思路和一句图题。"
+  },
+  {
+    "id": "07",
+    "directory": "nature-gds-figure",
+    "skill": "nature-gds-figure",
+    "prompt": "版图有两个顶层 cell，2/0 层有闭合图形，缺少工艺说明。现在能画出刻蚀后的实体及真实高度吗？只列出需要确认的条件。"
+  },
+  {
+    "id": "08",
+    "directory": "nature-image2ppt",
+    "skill": "nature-image2ppt",
+    "prompt": "截图还原 PPT 已重建三页，第二页换过一组箭头，旧 QA 指向旧文件，当前环境看不到新渲染。现在能标记最终版吗？只判断状态。"
+  },
+  {
+    "id": "09",
+    "directory": "nature-literature-pipeline",
+    "skill": "nature-literature-pipeline",
+    "prompt": "做一次本地文献去重，别推送。A 和 B 是同一题名同一版本，标识为 10.9999/demo 和 https://doi.org/10.9999/demo。C 为作者明确关联的预印本，注明“旧数据”。该保留什么？"
+  },
+  {
+    "id": "10",
+    "directory": "nature-paper-card",
+    "skill": "nature-paper-card",
+    "prompt": "只有以下摘要。请做中文论文精读卡，重点判断新网格的准确性。\nWe tested a diffusion solver on one 64 × 64 grid. Over 80 runs, median relative L2 error was 0.12 for linear interpolation and 0.09 for the solver. No other resolutions were evaluated."
+  },
+  {
+    "id": "11",
+    "directory": "nature-paper-to-patent",
+    "skill": "nature-paper-to-patent",
+    "prompt": "技术材料 P001 只提到用温度传感器记录温度。能把“通过无线网络实时传输数据”直接加进独立权利要求吗？只分析材料支持情况。"
+  },
+  {
+    "id": "12",
+    "directory": "nature-paper-trans",
+    "skill": "nature-paper-trans",
+    "prompt": "翻译账本中第 2 页状态为 reserved，连接刚中断，第 1 页已验收。只说第 2 页下一步怎么处理，别发起生成。"
+  },
+  {
+    "id": "13",
+    "directory": "nature-paper-xray",
+    "skill": "nature-paper-xray",
+    "prompt": "论文式 (3) 令 u(x)=a x²，作者写 uₓ=2ax。请用 a=3、x=2 说明它和对参数 a 求导的区别。只讲这个式子。"
+  },
+  {
+    "id": "14",
+    "directory": "nature-paper2ppt",
+    "skill": "nature-paper2ppt",
+    "prompt": "只改第 4 页的标题和一句正文，保留其他页。原题“全面领先”，图中仅显示同一机器上 20 次运行，A 的耗时中位数从基线的 15 s 降为 12 s。直接给文案。"
+  },
+  {
+    "id": "15",
+    "directory": "nature-paper2word",
+    "skill": "nature-paper2word",
+    "prompt": "本地 Word 导出和结构检查均成功，只有可选渲染 proof 返回退出码 3。给我一句准确的交付说明。"
+  },
+  {
+    "id": "16",
+    "directory": "nature-proposal-writer",
+    "skill": "researchwrite",
+    "prompt": "把开题报告的一个目标改成可检验的研究问题。现有两种网格策略，计划在相同时间预算下比较浅水方程数值解的 L1 误差。只要一句。"
+  },
+  {
+    "id": "17",
+    "directory": "nature-reader",
+    "skill": "nature-reader",
+    "prompt": "Figure 2b says “The shading spans the 25th to 75th percentiles across 12 runs.” In plain English, what does the shading show?"
+  },
+  {
+    "id": "18",
+    "directory": "nature-ref-verifier",
+    "skill": "nature-ref-verifier",
+    "prompt": "模拟记录的正式卷期写 2025，DOI 后缀含 2024。现有查询结果只显示数据库未命中。仅凭这些能判错吗？不要联网。"
+  },
+  {
+    "id": "19",
+    "directory": "nature-response",
+    "skill": "nature-response",
+    "prompt": "Reviewer 2 asks for a robustness test. The authors have not decided whether to run it. Draft only the internal response note for this point."
+  },
+  {
+    "id": "20",
+    "directory": "nature-reviewer",
+    "skill": "nature-reviewer",
+    "prompt": "只审这一句“误差比基线低 10%”。表里只写本方法 0.18，基线 0.20，未提供重复次数。只给一条有依据的意见。"
+  },
+  {
+    "id": "21",
+    "directory": "nature-rockmech",
+    "skill": "nature-rockmech",
+    "prompt": "只改一句“材料强度普遍提高”。目前只有围压 5 MPa 下，试样 A 和 B 的峰值偏应力分别为 46 和 51 MPa。"
+  },
+  {
+    "id": "22",
+    "directory": "nature-social-science",
+    "skill": "nature-social-science",
+    "prompt": "横截面问卷来自一所高校，显示刷短视频时间与自报睡眠时长负相关。把“刷短视频导致全国大学生睡眠不足”改成可用的一句话。"
+  },
+  {
+    "id": "23",
+    "directory": "nature-statistics",
+    "skill": "nature-statistics",
+    "prompt": "同一批 8 块独立试片，每块用甲、乙仪器各测 5 次。编辑问每台仪器的独立样本量是否为 40，只回答这个问题并给理由。"
+  },
+  {
+    "id": "24",
+    "directory": "nature-writing",
+    "skill": "nature-writing",
+    "prompt": "只交付一段 120 字以内的中文结果。两台仪器测同一组 8 块试片，每台对每块测 5 次，先按片平均再取总体均值，甲 30.6 MPa，乙 28.9 MPa。未保留各片读数，未做检验。原稿说“甲显著优于乙”。"
+  }
+]

@@ -77,7 +77,7 @@ Distinguish measured ablation effects from expected effects.
 
 ## 09 Essential Formulas and Symbols
 
-Include only formulas essential to understanding. For each, give the formula, symbol meanings, purpose, intuition, and source pointer. Use `Not applicable` when appropriate.
+Include only formulas essential to understanding. For each, give the formula, symbol meanings, purpose, intuition, and source pointer. If none applies, say why in the reader’s language.
 
 ## 10 Experimental Design and Evidence Chain
 
@@ -99,7 +99,7 @@ Include only author-acknowledged limitations:
 | Limitation | Specific manifestation | Future direction proposed by the authors | Source |
 |---|---|---|---|
 
-If none are explicit, write `No explicit author-acknowledged limitation was found in the supplied source.` Do not fill the table. If useful, add a separate `Related constraints noted by the authors` subsection, clearly stating that these are not presented by the paper as formal limitations.
+If none are explicit, say so in the reader’s language and omit the empty table. Separately identify any constraints the authors mention without treating them as explicit limitations.
 
 ## 13 Critical Analysis
 
@@ -112,7 +112,7 @@ Include only specific, falsifiable concerns. Do not imitate a formal reviewer re
 
 ## 14 Knowledge Learned
 
-Extract transferable concepts, methods, formulas, and experimental designs. If not supplied by the user, title the subsection `Agent-derived knowledge candidates`.
+Extract transferable concepts, methods, formulas, and experimental designs. Label inferred lessons as suggestions in the reader’s language, for example “可借鉴的方法”. Keep user-supplied reflections distinct.
 
 ## 15 Connections to Existing Knowledge
 
@@ -131,4 +131,4 @@ For each candidate include:
 - possible failure modes;
 - innovation status: `unverified`, `partially checked`, or `prior-art checked`.
 
-Title Agent-generated content `Agent-derived research candidates`, not `My research ideas`.
+Label proposed ideas as suggestions in the reader’s language, for example “可验证的研究设想”. Do not attribute them to the reader. For Chinese cards, use 如何验证、可能失败的原因 and 创新状态 so the bundled auditor can identify those fields.

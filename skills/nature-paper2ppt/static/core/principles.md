@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Transform a scientific paper or paper-derived notes into a complete Chinese, figure-integrated PPTX presentation package with a Nature-style reporting logic.
+Transform a scientific paper or paper-derived notes into an evidence-led PPTX in the requested language, Chinese by default.
 
 When the user requests a deck, deliver a real `.pptx` rather than stopping at an outline or script. If the user explicitly requests only an outline, explanation, or approval stage, honor that scope. Keep supporting files minimal unless the user asks for more traceability.
 
@@ -10,7 +10,7 @@ Use this skill for papers across scientific fields, including life sciences and 
 
 ## Core principle
 
-Use the paper's scientific argument as the presentation spine. The default slide logic should help the audience answer, in order:
+Organize the presentation around the scientific argument. Use the following audience questions to check coverage, in whatever order best serves the talk.
 
 1. Why does this problem matter?
 2. What gap or bottleneck does the paper address?

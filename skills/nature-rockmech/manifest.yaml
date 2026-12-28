@@ -6,16 +6,7 @@ description: >
   restructuring, or diagnosis request. Extends nature-polishing; does not
   replace it.
 
-always_load:
-  # Shared layer — same four core files every Nature skill loads
-  - ../nature-shared/core/reader-workflow.md
-  - ../nature-shared/core/paper-type-taxonomy.md
-  - ../nature-shared/core/ethics.md
-  - ../nature-shared/core/terminology-ledger.md
-  # Overlay-local core
-  - static/core/failure-modes-rockmech.md
-  - static/core/output-format.md
-  - references/terminology-baseline.md
+always_load: []
 
 axes:
   paper_type:
@@ -43,19 +34,32 @@ axes:
       Sciences, rmre for Rock Mechanics and Rock Engineering, ijmst for
       International Journal of Mining Science and Technology. Use
       elsevier-rockmech for any other English engineering title (TUST, JRMGE,
-      IJCST) or when the target is unstated.
-      Never route Nature-portfolio targets here: the stance conflicts; see
-      references/nature-tier-contrast.md.
+      IJCST) when the guidance fits. Skip this axis for an unspecified target.
+      For a Nature Portfolio target skip the engineering journal axis.
+      Consult references/nature-tier-contrast.md for the differences.
     values:
       elsevier-rockmech: static/fragments/journal/elsevier-rockmech.md
       ijrmms:            static/fragments/journal/ijrmms.md
       rmre:              static/fragments/journal/rmre.md
       ijmst:             static/fragments/journal/ijmst.md
-    default: elsevier-rockmech
     multi: false
 
 references:
   on_demand:
+    - condition: diagnosing narrative order or reconstructing a whole argument
+      path: ../nature-shared/core/reader-workflow.md
+    - condition: choosing between ambiguous contribution types
+      path: ../nature-shared/core/paper-type-taxonomy.md
+    - condition: checking attribution, disclosures, author responsibilities or sensitive claims
+      path: ../nature-shared/core/ethics.md
+    - condition: recurring terms, symbols or abbreviations need alignment across sections or artifacts
+      path: ../nature-shared/core/terminology-ledger.md
+    - condition: auditing rock mechanics assumptions, comparisons or validity
+      path: static/core/failure-modes-rockmech.md
+    - condition: organizing a full manuscript diagnosis
+      path: static/core/output-format.md
+    - condition: resolving domain terminology or conflicting technical definitions
+      path: references/terminology-baseline.md
     - condition: the manuscript concerns borehole pressure relief, destressing, rockburst, coal bump, anti-burst support, or microseismic/AE early warning
       path: references/topic-borehole-relief-rockburst.md
     - condition: the user questions where a rule comes from, or a rule needs tracing back to published samples

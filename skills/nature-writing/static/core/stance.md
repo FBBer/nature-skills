@@ -8,7 +8,7 @@
 
 ## Reader workflow
 
-See `../../../nature-shared/core/reader-workflow.md` (loaded via manifest `always_load`) for the 5-step reader question sequence. Draft and revise so the paper answers those questions in order.
+For a whole argument, use [reader questions](../../../nature-shared/core/reader-workflow.md) to find gaps. Let the evidence and target audience determine the order.
 
 ## Claim discipline
 

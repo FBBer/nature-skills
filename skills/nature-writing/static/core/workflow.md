@@ -6,21 +6,21 @@ Use these steps for a new section or substantial restructuring. For a title, sin
 
 > In [system/problem], we show [advance] using [approach], supported by [evidence], with [boundary].
 
-Force every section to serve this sentence. If the sentence cannot be written, the paper does not yet have an argument — surface that to the user.
+For a larger draft, use this example to test whether the central claim and boundary are clear. Adapt it to the paper. Reviews and exploratory work may organize around a question instead.
 
 ## 1b. Build the Terminology Ledger
 
-On first contact with the material, extract the recurring terms, abbreviations, notation, and proper names into a Terminology Ledger before drafting any prose. Lock the canonical forms and reuse them across every section. See `../../../nature-shared/core/terminology-ledger.md`.
+Reuse established names and notation. Build a [terminology ledger](../../../nature-shared/core/terminology-ledger.md) when recurring terms need alignment across sections.
 
 ## 2. Choose section architecture
 
-Pick the section structure from the relevant `section/*.md` fragment and, if needed, deeper patterns from `references/article-architecture.md`.
+Treat section fragments as options. Preserve the author’s structure if it makes the evidence easy to follow. For alternatives see [article architecture](../../references/article-architecture.md).
 
-## 3. Map each paragraph to one job
+## 3. Check the reader’s path
 
-Each paragraph must do exactly one job from: context, gap, approach, result, comparison, mechanism, implication, limitation.
+Identify what a reader should understand after each paragraph. Keep a comparison, its evidence and a necessary qualification together when separating them would obscure the result.
 
-If a paragraph carries two jobs, split it before drafting.
+Split a paragraph if competing messages are hard to follow. Combine adjacent ones when they deliver the same point.
 
 ## 3a. Allocate Results evidence before drafting
 
@@ -40,7 +40,7 @@ Ask only when an unresolved choice would materially change the core argument, ev
 
 If the user explicitly requested outline approval before prose, deliver the outline and wait. Otherwise complete the requested draft and applicable checks without adding an outline-approval stage. Preserve existing approvals across follow-ups.
 
-When a requested voice cannot be inferred from supplied prose or prior corrections, ask for a short writing sample and calibrate to its style, never its claims or facts.
+Use supplied prose to infer voice without transferring claims. If no sample is available, follow the requested genre unless a particular voice is essential.
 
 ## 4. Draft from evidence outward
 
@@ -57,14 +57,14 @@ Sweep for `first`, `unique`, `unprecedented`, `comprehensive`, `complete`, `alwa
 ## 7. Run a paragraph-flow check
 
 - One paragraph, one message.
-- The first sentence is the topic / claim.
+- Open with the claim, observation or problem that best connects to the preceding passage.
 - Each subsequent sentence has an explicit relation to the previous one (cause, comparison, restriction, example).
 
 For full reverse-outlining, open `references/paragraph-flow.md`.
 
 ## 8. Return prose plus notes
 
-Output the draft together with explicit notes on assumptions, missing inputs, and where evidence is needed. See `output-format.md`.
+Lead with the requested text. Surface evidence gaps that affect the claim. Use the [output guide](output-format.md) for larger deliveries.
 
 ## 9. Revise by targeted edit, not full rewrite
 

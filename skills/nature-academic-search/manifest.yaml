@@ -12,9 +12,7 @@ description: >
 # static/fragments/, which would break those internal links. nature-academic-
 # search does not use the prose-oriented nature-shared layer.
 
-always_load:
-  - static/core/tools.md
-  - static/core/routing-and-ops.md
+always_load: []
 
 axes:
   workflow:
@@ -39,6 +37,10 @@ axes:
 
 references:
   on_demand:
+    - condition: identifying which search and metadata tools are available
+      path: static/core/tools.md
+    - condition: routing a live query, configuring access or handling retrieval failures
+      path: static/core/routing-and-ops.md
     - condition: full source reliability tiers (T1/T2/T3) and fallback routing rules
       path: references/source-tiers.md
     - condition: deduplication across sources (used by WFs 1, 2, 5a)

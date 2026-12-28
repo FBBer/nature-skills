@@ -3,15 +3,10 @@ version: 2.8.0
 description: >
   Declarative manifest for the static/dynamic split. SKILL.md uses this to
   decide which fragments to load for a given figure request. The main axis is
-  the plotting backend (Python or R). The first plotting use should establish
-  a saved user preference; later tasks reuse that preference unless the user
-  explicitly changes it. The large body of design, API, pattern, and QA
-  material stays in on-demand references.
+  the plotting backend (Python or R). Respect explicit choices and established
+  preferences. Load publication or illustration details for the relevant task.
 
-always_load:
-  # Skill-local core (figure does not use the prose-oriented nature-shared layer)
-  - static/core/contract.md
-  - static/core/stance.md
+always_load: []
 
 routes:
   graphical_abstract_workflow:
@@ -74,6 +69,12 @@ axes:
 
 references:
   on_demand:
+    - condition: preparing a publication export, a specialized illustration or a full figure audit
+      path: static/core/contract.md
+    - condition: choosing visual conventions for the specialized workflow
+      path: static/core/stance.md
+    - condition: building a schematic, producing image plates or auditing a full submission
+      path: full-workflow.md
     - condition: convert a user request into core conclusion, evidence hierarchy, panel map, and review-risk checks
       path: references/figure-contract.md
     - condition: plan, restructure, or audit a multi-panel manuscript figure; decide panel roles or main-versus-Extended-Data placement; or align figure order with a Results evidence chain

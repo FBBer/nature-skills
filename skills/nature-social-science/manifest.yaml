@@ -2,27 +2,15 @@ name: nature-social-science
 version: 1.0.0
 description: >
   Declarative manifest for the social-science topic-development and
-  argumentation workbench. SKILL.md routes each request to one entry mode
-  (A/B/C) and one or more of the eight workflow steps; this manifest maps
-  those routes to the reference files that carry the detailed instructions,
-  prompt templates, worksheets, and terminology.
+  argumentation workbench. Match the starting point and requested decision
+  to the relevant steps, worksheets or terminology.
 
-# Design note: nature-social-science is a staged, gate-controlled workflow
-# (search space -> landscape -> unresolved problems -> evidence map ->
-# candidate RQs -> academic survival -> feasibility -> shortlist), with a
-# separate academic-expression discipline layer. Its variation — the user's
-# entry point and current step — is handled by the routing table in SKILL.md,
-# not by loading different large content bodies. The split is therefore one
-# always-loaded foundations file plus on-demand per-step references. The skill
-# does not use the prose-oriented nature-shared layer; it governs
-# social-science research design and honest-claim discipline, with its own
-# status systems and prompt library.
-
-always_load:
-  - references/01-foundations.md
+always_load: []
 
 references:
   on_demand:
+    - condition: framing a topic, selecting the entry stage or revisiting research-design assumptions
+      path: references/01-foundations.md
     - condition: Step 1 search space / Step 2 research landscape (literature mapping) / Step 3 unresolved problems
       path: references/02-workflow-steps1-3.md
     - condition: Step 4 evidence map and claim ceiling / Step 5 candidate research questions

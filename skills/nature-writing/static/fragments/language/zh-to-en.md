@@ -1,6 +1,6 @@
 # Language: Chinese-to-English (writing)
 
-Use this when the user's notes are Chinese, mixed Chinese-English, or organized as lab notes rather than manuscript prose.
+Use this for requested English prose from Chinese or mixed-language notes. A Chinese deliverable stays Chinese.
 
 ## Translate intent, not syntax
 
@@ -30,7 +30,7 @@ Then write English in the order required by the section, not in the order of the
 
 ## Output convention
 
-For Chinese-author notes, provide polished English **first**, then brief Chinese notes explaining major structural choices. This lets a Chinese author verify intent without re-reading the English from scratch.
+Give the requested English text first. Add brief Chinese explanations only when requested or useful for resolving ambiguity. Respect requests for prose alone.
 
 ## Deeper reference
 

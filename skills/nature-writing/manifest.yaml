@@ -5,16 +5,7 @@ description: >
   decide which fragments to load for a drafting, restructuring, or
   initial-submission request.
 
-always_load:
-  # Shared layer — common to nature-polishing and nature-writing
-  - ../nature-shared/core/reader-workflow.md
-  - ../nature-shared/core/paper-type-taxonomy.md
-  - ../nature-shared/core/ethics.md
-  - ../nature-shared/core/terminology-ledger.md
-  # Skill-local core
-  - static/core/stance.md
-  - static/core/workflow.md
-  - static/core/output-format.md
+always_load: []
 
 axes:
   task:
@@ -65,13 +56,12 @@ axes:
 
   language:
     detect: |
-      Detect the source language of the user's notes. Use zh-to-en when the
-      input is Chinese, mixed Chinese-English, or organized as Chinese lab
-      notes. Otherwise use en.
+      Use these fragments only for English output. Select zh-to-en for
+      Chinese or mixed source notes and en for English sources. For other
+      output languages, preserve the requested language and notation.
     values:
       en:             static/fragments/language/en.md
       zh-to-en:       static/fragments/language/zh-to-en.md
-    default: en
     multi: false
 
   journal:
@@ -93,6 +83,20 @@ axes:
 
 references:
   on_demand:
+    - condition: diagnosing narrative order or reconstructing a whole argument
+      path: ../nature-shared/core/reader-workflow.md
+    - condition: choosing between ambiguous contribution types
+      path: ../nature-shared/core/paper-type-taxonomy.md
+    - condition: checking attribution, disclosures, author responsibilities or sensitive claims
+      path: ../nature-shared/core/ethics.md
+    - condition: recurring terms, symbols or abbreviations need alignment across sections or artifacts
+      path: ../nature-shared/core/terminology-ledger.md
+    - condition: framing a new argument and identifying its evidence boundary
+      path: static/core/stance.md
+    - condition: drafting a section or restructuring a manuscript
+      path: static/core/workflow.md
+    - condition: choosing deliverables for a full draft, an audit or an initial submission
+      path: static/core/output-format.md
     - condition: task is manuscript and the user is drafting, restructuring, or compressing Results or full main text; deciding what belongs in main text versus captions or SI; preventing revision accretion; reducing statistical or claim repetition; or building the shortest sufficient evidence chain
       path: ../nature-shared/core/main-text-discipline.md
     - condition: target is flagship Nature, Nature Communications, Nature Machine Intelligence, or another Nature Portfolio title and the user is drafting or restructuring Results, Discussion, or their boundary; testing claim escalation; deciding whether local interpretation or robustness advances the claim; or separating necessary recap from redundant re-demonstration

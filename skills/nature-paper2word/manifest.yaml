@@ -5,5 +5,11 @@ description: >
   as md-to-word-docx; this skill is documentation only. The engine's complete
   manual ships inside that package — `md-to-word --contract` prints the path.
 
-always_load:
-  - ../nature-shared/core/terminology-ledger.md
+always_load: []
+
+references:
+  on_demand:
+    - condition: recurring terms, symbols or abbreviations need alignment across sections or artifacts
+      path: ../nature-shared/core/terminology-ledger.md
+    - condition: mapping a template, running the compiler, interpreting gates or checking the result
+      path: references/export.md

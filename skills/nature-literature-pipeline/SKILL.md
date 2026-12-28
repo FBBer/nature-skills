@@ -1,8 +1,6 @@
 ---
 name: nature-literature-pipeline
-description: |
-  Complete automated literature discovery pipeline: multi-source search → six-dimension scoring → fine reading → formatted delivery → archival.
-  Combines a configurable engine with daily cron-driven application layer. Works with Feishu, Telegram, or any messaging platform.
+description: "Monitor a topic, rank new papers, prepare literature digests or archive research notes. Use for 文献追踪、定期推送、专题综述与归档. One-off searches can use nature-academic-search."
 license: MIT
 metadata:
   author: Jiahao8595
@@ -11,102 +9,14 @@ metadata:
     related_skills: [nature-academic-search, nature-citation, arxiv, zotero]
 ---
 
-# Nature Literature Pipeline
+# Literature monitoring
 
-A complete, production-tested automated literature pipeline. Not just "search for papers" — it's a structured engine that scores, classifies, reads, delivers, and archives research papers daily.
+Start from the research question, sources, time window and audience. A one-off digest can use the supplied records directly. Use the [profile](templates/literature-push-template.md) for a reusable feed. Choose the search breadth, cutoff and digest length to fit the request and evidence.
 
-## What It Does
+Track source, date and coverage. Deduplicate across runs by DOI, arXiv and OpenAlex IDs, checking title and version before merging. Connect a preprint with its published article without losing meaningful changes. If an index fails, try an available alternative and note the gap. Distinguish an empty search from failed retrieval.
 
-```
-Cron (daily trigger, e.g. 08:30)
-  │
-  ├─ ① SEARCH (30 candidates)
-  │   arXiv / OpenAlex / Crossref / Semantic Scholar (auto-degradation)
-  │
-  ├─ ② COARSE FILTER (30 → 5)
-  │   Six-dimension scoring: topic match × 35 + methodology × 20
-  │   + journal quality × 15 + network relevance × 10
-  │   + applied value × 10 + archival value × 10
-  │
-  ├─ ③ FINE READ (top 5)
-  │   Abstract-level or full-text. Source level tagged:
-  │   Full-text / Abstract only / Metadata only
-  │
-  ├─ ④ DELIVER
-  │   Formatted digest to Feishu/Telegram/etc.
-  │   🏅 rank | title | journal | ⭐ score | 💡 one-liner
-  │   🔬 methods | 📊 key results | 🧭 commentary
-  │
-  └─ ⑤ ARCHIVE
-      DOI/arXiv de-dup → classify → write notes → update index
-```
+Rank by relevance to the actual question. For weighted rankings use the [six-dimension rubric](references/scoring-system.md) or the user’s criteria, check caps and recompute totals. Distinguish full text, abstract and metadata only. Keep findings separate from commentary. Do not infer results from titles or pad a shortlist.
 
-## Quick Start
-
-After installing, tell your agent:
-
-```
-My research area is [X], keywords: [Y], deliver to [feishu group name], archive to [path]
-```
-
-The agent will configure keywords, delivery target, and archive path automatically.
-
-Then set up a daily cron job:
-
-```
-Set up a daily literature push at 08:30 Beijing time, 30 candidates, top 5 delivered
-```
-
-## Architecture
-
-The skill is organized in two layers:
-
-| Layer | Purpose | Files |
-|-------|---------|-------|
-| **Engine** | Scoring, classification, note templates, gap analysis | `references/scoring-system.md`, `references/gap-analysis.md`, `references/note-template.md` |
-| **Application** | Daily cron pipeline, delivery formatting, archival workflow | `references/push-format.md`, `references/cron-setup.md`, `references/review-compilation-workflow.md` |
-
-## Configuration
-
-All domain-specific content is configurable:
-
-- **Keywords** — your research keywords (English + Chinese)
-- **Scoring weights** — adjust the six dimensions for your field
-- **Classification rules** — define your own tier system (A-E or custom)
-- **Delivery target** — Feishu group, Telegram channel, email, etc.
-- **Archive path** — local vault/wiki directory
-
-A config template is provided in `templates/literature-push-template.md`.
-
-## Built-in Safeguards
-
-- **Score validation**: Each dimension capped, total recalculated — no 11/10 allowed
-- **Triple de-duplication**: DOI / arXiv ID / OpenAlex ID
-- **Graceful degradation**: Semantic Scholar down → auto-switch to OpenAlex + Crossref + arXiv
-- **Read-only archive**: Daily pipeline writes to `raw/` literature directory only; never modifies wiki/knowledge base without user approval
-
-## Related Skills
-
-- `nature-academic-search` — ad-hoc literature search (complementary; this skill adds structured daily automation)
-- `nature-citation` — CNS citation export (for importing pipeline discoveries into manuscripts)
-- `zotero` — library management (for long-term organization of pipeline outputs)
-- `arxiv` — arXiv API (used as a search source)
-
-## References
-
-| Reference | Purpose |
-|-----------|---------|
-| `references/scoring-system.md` | Six-dimension scoring rubric with weights, caps, and evaluation logic |
-| `references/gap-analysis.md` | Methodology for identifying research gaps through systematic literature survey |
-| `references/note-template.md` | Standardized literature note format with YAML frontmatter |
-| `references/push-format.md` | Daily digest message template with field guidelines and example |
-| `references/cron-setup.md` | Cron job creation, verification, and manual fallback procedures |
-| `references/review-compilation-workflow.md` | End-to-end workflow for concentrated literature review writing |
-
-## Pitfalls
-
-1. **Keyword drift**: Review keywords monthly — research directions evolve
-2. **Score inflation**: Subagents may inflate scores; always validate arithmetic
-3. **Duplicate creep**: Classic papers will reappear; maintain a dedup index
-4. **Wiki safety**: Pipeline writes to `raw/` only; wiki integration is manual
-5. **Cron locality**: Hermes cron is local, not cloud — machine must be running
+- Adapt the [digest](references/push-format.md), [gap analysis](references/gap-analysis.md) or [review synthesis](references/review-compilation-workflow.md) to the deliverable.
+- For authorized archiving, use [notes](references/note-template.md) under the configured raw literature directory. Preserve earlier notes and avoid updating a wiki without approval.
+- Schedule or send only when requested, using the correct destination, time zone and [available scheduler](references/cron-setup.md). Verify the actual job or delivery before reporting success. If unavailable, return a usable digest or configuration. Check delivery history before retrying.

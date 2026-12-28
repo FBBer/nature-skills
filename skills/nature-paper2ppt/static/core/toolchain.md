@@ -2,7 +2,7 @@
 
 ## Toolchain policy
 
-Use a cross-platform Python-first stack unless the user explicitly asks for something else:
+Keep the requested or established authoring environment when it supports the required edits, notes and verification. A portable Python option uses the following components.
 
 - PyMuPDF for metadata, text extraction, page rendering, and page-level crops,
 - Pillow for figure crops, contact sheets, and lightweight preview images,

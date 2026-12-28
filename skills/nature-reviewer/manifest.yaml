@@ -11,12 +11,14 @@ description: >
 # The official/local criteria and QA checks are always relevant to final reports,
 # but domain-specific gates should only load for manuscripts in covered domains.
 
-always_load:
-  - references/editorial criteria and processes.md
-  - references/source-basis.md
+always_load: []
 
 references:
   on_demand:
+    - condition: applying Nature criteria to a full assessment
+      path: references/editorial criteria and processes.md
+    - condition: separating journal criteria and supporting local review practice
+      path: references/source-basis.md
     - condition: executing the full isolated-review workflow, preparing immutable reviewer inputs, or resolving assessment order
       path: references/reviewer-workflow.md
     - condition: weighting originality, scientific importance, interdisciplinary readership, technical soundness, or readability

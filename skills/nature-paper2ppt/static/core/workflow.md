@@ -10,13 +10,13 @@ Do not invent missing numbers, mechanisms, datasets, or figure details. Use a tw
 
 ## Step 2. Classify the paper and choose the presentation logic
 
-The router already detected the `paper_type` axis and loaded the matching arc fragment. Confirm the classification against the source, then follow that fragment's arc (`claim-first`, `question-to-evidence`, `problem-to-solution`, `workflow-to-validation`, or `evidence-map`) when ordering slides.
+For a new deck use the paper-type fragment as one possible narrative. A decisive result, a practical challenge or an unresolved question can each lead when the evidence supports it.
 
 ## Step 3. Build the Chinese presentation plan
 
-Default length: 12-16 slides for a 15-20 minute report; prefer 10-14 for a quick or unspecified request; expand beyond 16 only for a detailed seminar deck or when the paper genuinely needs the space. Use the default slide structure from the loaded paper-type fragment and adapt it to the paper. Do not force every paper into the same template.
+Choose slide count and pacing to fit the requested duration, audience, evidence and template. Reserve space for hard-to-read plots and comparisons. An explicit slide count takes priority.
 
-Before authoring, plan the visual rhythm: assign each slide a visual role and a composition type, and avoid repeating the same role/composition too often. For the composition-type catalogue and the rule against single-layout-family decks, open `references/design-and-layout.md`.
+Choose a composition suited to each claim. Repeat a layout for a direct visual comparison when it helps. Consult the [design examples](../../references/design-and-layout.md) as needed.
 
 ## Step 4. Select figures as evidence, not decoration
 
@@ -24,17 +24,17 @@ Prioritize figures that carry the argument: design/workflow, main evidence, vali
 
 ## Step 5. Extract and prepare figure assets
 
-Extract or render only selected figures, crop dense panels, keep original data visuals unchanged, save under `output/assets/figures/`, and record traceability in `output/asset_manifest.md`. For a standard 10-14 slide deck, usually select 4-8 assets. Prefer editable PPT-native tables/charts when values are explicit. Run the figure-crop self-check before insertion. A crop that removes panel letters, axes, legends, scale bars, method labels, table headers, or scientifically necessary annotations is a high-severity defect and must be re-extracted, expanded, or split into multiple slides before insertion. Full extraction, crop, and self-check rules are in `references/figure-assets.md`.
+Extract or render only selected figures, crop dense panels, keep original data visuals unchanged, save under `output/assets/figures/`, and record traceability in `output/asset_manifest.md`. Prefer editable PPT-native tables/charts when values are explicit. Run the figure-crop self-check before insertion. A crop that removes panel letters, axes, legends, scale bars, method labels, table headers, or scientifically necessary annotations is a high-severity defect and must be re-extracted, expanded, or split into multiple slides before insertion. Full extraction, crop, and self-check rules are in `references/figure-assets.md`.
 
 ## Step 6. Write slide-by-slide content
 
-For each slide write: Chinese title (conclusion-style where possible), slide purpose, suggested layout, 2-4 concise Chinese bullets, the selected figure/table asset if any, Chinese caption and interpretation, one core takeaway sentence, and a concise Chinese speaker note when oral explanation helps. Each slide makes one point. Avoid template-like phrases such as “一句话总结”, “最有价值的后续方向”, “不是……而是……”, generic “提供新视角”, or repeated slogan structures; use paper-specific, evidence-grounded Chinese instead.
+Write a precise title and the content that readers need to interpret the evidence. Use the requested language, Chinese by default. A clear figure with direct labels may suffice. Use speaker notes for the oral explanation instead of repeating slide text.
 
-Respect the on-slide text budget: write for the slide, not the manuscript; most explanation belongs in speaker notes. Order each result slide as hero evidence first, then a narrow interpretation rail, then only the minimum labels. The detailed text budget, evidence hierarchy, layout-adaptation, anti-template, archetype, title, and density rules are in `references/design-and-layout.md`.
+Check the presentation at viewing size. Keep labels close to the data they explain. Give competing results space or separate them when necessary.
 
 ## Step 7. Build the actual PPTX deck
 
-Create a real `.pptx` as the primary deliverable with `python-pptx` (or a user-provided template) using 16:9 by default, Chinese titles/bullets/captions/notes, source labels on figure slides, content-sized text boxes with conservative margins and no expected clipping, and consistent typography. Let slide geometry follow the figure rather than forcing the figure into a fixed 1:1 template. Align titles, figure edges, source labels, caption bands, and bottom notes to a small set of slide guides; avoid near-miss alignment where objects are off by only a few points. Treat automatic text shrinking as a last resort: prefer shorter text, larger boxes, or splitting the slide; never deliver a slide whose text is expected to overflow or be clipped. Full composition and text-fitting implementation rules are in `references/design-and-layout.md`.
+Create a real `.pptx` as the primary deliverable using the available authoring tools and the requested template or aspect ratio (default 16:9), source labels on figure slides, content-sized text boxes with conservative margins and no expected clipping, and consistent typography. Let slide geometry follow the figure rather than forcing the figure into a fixed 1:1 template. Align titles, figure edges, source labels, caption bands, and bottom notes to a small set of slide guides; avoid near-miss alignment where objects are off by only a few points. Treat automatic text shrinking as a last resort: prefer shorter text, larger boxes, or splitting the slide; never deliver a slide whose text is expected to overflow or be clipped. Full composition and text-fitting implementation rules are in `references/design-and-layout.md`.
 
 ## Step 8. Self-review and corrective revision loop
 

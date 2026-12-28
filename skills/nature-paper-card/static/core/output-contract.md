@@ -24,13 +24,13 @@ The file must contain:
 - Sections 01-16 in order;
 - source pointers for substantive paper-derived claims;
 - provenance labels for external facts, analysis, hypotheses, and user-supplied judgments;
-- explicit `Not applicable` or `Not assessable` markers where needed.
+- clear distinctions between missing evidence and inapplicable items. Use natural phrases in the reader’s language, such as “摘要未报告” or “此项不适用”. Group missing fields with the same reason.
 
 Do not create Sections 17 or 18.
 
 ## Evidence-status header
 
-Include:
+Localize the seven labels and descriptions as needed. Preserve the exact locator-mode value and one blockquote line per field. For example, use the following header in English.
 
 ```markdown
 > Source coverage: Full paper / Partial paper / Abstract only / Metadata only

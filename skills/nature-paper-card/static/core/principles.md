@@ -36,10 +36,10 @@ Separate content into:
 - `[Hypothesis]` - proposed explanation or research direction requiring testing;
 - `[User]` - a judgment or connection supplied by the user.
 
-Do not write Agent-generated analysis in the user's voice. Use `Agent-derived candidate` where a section asks for the user's knowledge, connection, or idea and the user has not supplied one.
+Do not write Agent-generated analysis in the user's voice. When a section asks for the user's knowledge, connections or ideas, distinguish their own input from suggestions in the reader’s language.
 
 ## Applicability
 
-Keep the 16 headings stable, but adapt their contents to the paper type. A review may not have system modules or ablations; a theoretical paper may not have datasets; a clinical paper may not have a conventional component-removal study. Use `Not applicable` with a reason instead of forcing a methods-paper template onto every paper.
+Keep the 16 headings stable, but adapt their contents to the paper type. A review may not have system modules or ablations; a theoretical paper may not have datasets; a clinical paper may not have a conventional component-removal study. Explain in the reader’s language why a field does not apply when the paper type calls for it.
 
 For hybrid papers, apply one primary analytical lens and at most one secondary lens. The primary lens governs the card's main argument; the secondary lens adds missing checks without duplicating the whole card.

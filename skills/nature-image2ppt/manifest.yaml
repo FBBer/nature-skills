@@ -14,3 +14,8 @@ runtime:
   entrypoint: cli/image2ppt/cli.py
   requirements: requirements.txt
   config_template: config.example.yaml
+
+references:
+  on_demand:
+    - condition: preparing, resuming or validating an actual reconstruction
+      path: references/run-commands.md

@@ -76,11 +76,7 @@ Use verbs that match evidence:
 
 ## Paper framing versus verification
 
-Prefix an unverified field history with:
-
-```text
-[Paper-framed; external verification not performed]
-```
+Attribute an unverified account of field history to the paper in the reader’s language. For example, “以下沿革据作者叙述，未经独立核实。”
 
 Do not call a method first, novel, state of the art, or unprecedented solely because the authors do.
 

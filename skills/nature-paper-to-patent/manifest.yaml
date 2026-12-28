@@ -4,10 +4,7 @@ description: >
   Agent-neutral routing manifest for converting research disclosures into
   evidence-grounded Chinese invention patent drafts.
 
-always_load:
-  - static/core/principles.md
-  - static/core/workflow.md
-  - static/core/output-contract.md
+always_load: []
 
 axes:
   source_format:
@@ -60,6 +57,12 @@ axes:
 
 references:
   on_demand:
+    - condition: classifying feature support in the source record
+      path: static/core/principles.md
+    - condition: building formal claims, inventories or disclosure documents
+      path: static/core/workflow.md
+    - condition: validating a structured draft or full package
+      path: static/core/output-contract.md
     - condition: drafting or auditing Chinese claims and specification
       path: references/cn-patent-drafting-guide.md
     - condition: creating figures or selecting a paper methodology figure

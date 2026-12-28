@@ -9,20 +9,16 @@ description: >-
 
 # Nature Figure
 
-Start with the question the reader needs to answer. Choose the visual form, composition and emphasis freely. Respect explicit choices and existing work. Keep a local edit local.
+Design around the comparison a reader needs to make. Choose the graphic, composition and emphasis. A single view can be enough. Add a panel when it answers a distinct question or lets the reader check a result. Respect the requested view, existing style and scope of a local edit.
 
-Make the quantity, reference and units clear. When a difference matters, show its direction and size without making readers subtract values or repeatedly decode a legend. Distinguish measured quantities from schematic elements in unfamiliar designs. Set the density and number of views by what readers need to compare and verify. Make the pattern easy to spot and the relevant values easy to look up at meaningful precision. Keep order, scales and visual cues consistent when they carry the same meaning.
+Show units, reference, direction and magnitude at meaningful precision. Make the key difference visible and its value easy to find. Keep ordering, scales and visual cues consistent when meanings coincide. Distinguish measured values from schematic geometry. Keep observations, uncertainty, exclusions and transformations traceable. Check the claim against the data. Keep private work details out of published figures.
 
-Preserve the observations. Make consequential transformations, exclusions and uncertainty traceable. Check claims against the data, including evidence that qualifies the main finding. Keep private work details out of publishable material.
+Use the requested or established Python/R environment. If unclear, check the [backend preference](scripts/nature_figure_backend.py) before asking. Skip backend selection for planning or auditing only. If execution is unavailable, offer reproducible code or a specification and identify pending checks. Never report a render or visual inspection you could not perform.
 
-Render in the requested or established environment. If unclear, check the [backend preference](scripts/nature_figure_backend.py) before asking.
+Default to Arial for Latin text, with bold titles and regular labels. Fall back to Helvetica, DejaVu Sans, then the system sans-serif. Check glyph coverage for other scripts. Follow explicit user, template or journal typography.
 
-For new plots, default to Arial for Latin text, with bold titles and regular labels. Fall back to Helvetica, then DejaVu Sans, then the system sans-serif. Follow explicit user, template or journal typography requirements.
+After every generated or revised Python/R scientific figure, run [collision checks](scripts/audit_figure_collisions.py) on the exported PDF. Check [panel alignment](scripts/audit_panel_alignment.py) where panels are comparable. Use the [print checks](references/print-checks.md) at final size, correct defects and verify the revision.
 
-After every generated or revised Python/R scientific figure, run [collision checks](scripts/audit_figure_collisions.py) on the exported PDF. Check [alignment](scripts/audit_panel_alignment.py) for comparable panels. Use the [print checks](references/print-checks.md) to read the result at its intended size, correct concrete defects and verify the revision.
+Use [panel roles](references/multipanel-evidence-architecture.md) or [Results structure](../nature-shared/core/nature-results-discussion.md) for complex evidence. For AI-assisted graphical abstracts start with the [policy and workflow](references/ai-graphical-abstract-workflow.md). For schematics, image plates or a full submission audit use the [specialized workflow](full-workflow.md), [contract](static/core/contract.md) and [stance](static/core/stance.md).
 
-When useful, consult [panel roles](references/multipanel-evidence-architecture.md) or [Results structure](../nature-shared/core/nature-results-discussion.md). Apply [Nature](references/nature-article-requirements.md) or [NMI](../nature-shared/journal-formats/nature-machine-intelligence.md) requirements only for the corresponding journal.
-
-For Nature Machine Intelligence, count the title and all panel descriptions as one figure legend. Aim for 150–250 English words. The 2018 guide advised fewer than 300 words per complete legend. Follow newer instructions from the editor or submission system.
-
-For AI-assisted graphical abstracts, start with the [policy and workflow](references/ai-graphical-abstract-workflow.md). Skip backend selection for planning or auditing only. For schematics, image plates or a full submission audit, use the [specialized workflow](full-workflow.md).
+Apply [Nature](references/nature-article-requirements.md) or [Nature Machine Intelligence](../nature-shared/journal-formats/nature-machine-intelligence.md) only for the named journal. For NMI count the title and all panel descriptions as one legend. Aim for 150–250 words. The 2018 guide advised fewer than 300 words per complete legend. Follow updated journal instructions.

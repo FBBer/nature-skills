@@ -6,13 +6,7 @@ description: >
   axis is the source format, which changes how text, figures, and tables are
   extracted before the bilingual reader is built.
 
-always_load:
-  # Shared layer — common to the nature-* skills
-  - ../nature-shared/core/terminology-ledger.md
-  # Skill-local core
-  - static/core/principles.md
-  - static/core/workflow.md
-  - static/core/output-contract.md
+always_load: []
 
 axes:
   source_format:
@@ -35,6 +29,14 @@ axes:
 
 references:
   on_demand:
+    - condition: recurring terms, symbols or abbreviations need alignment across sections or artifacts
+      path: ../nature-shared/core/terminology-ledger.md
+    - condition: preserving completeness or resolving ambiguities in a bilingual reader
+      path: static/core/principles.md
+    - condition: producing a complete translation with source anchors
+      path: static/core/workflow.md
+    - condition: checking coverage, links and final reader files
+      path: static/core/output-contract.md
     - condition: cropping figures/tables, placement near first mention, tight-crop rules
       path: references/figure-extraction.md
     - condition: exact paper.md / source_map.json field schema and block shapes
